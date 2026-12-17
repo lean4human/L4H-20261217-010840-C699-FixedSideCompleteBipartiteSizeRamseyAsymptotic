@@ -9,5 +9,36 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010840-C699-FixedSideCompleteBipartiteSizeRamseyAsymptotic",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "db536b78e1e9c30e26c527388aed6ad1fd5ee1fa566164e72fb4a06efdf1b291",
+      "source": {
+        "revision": "0fa1739e79d24f4c50f545206d348b14db3e7a35",
+        "path": "README.md",
+        "sha256": "a68f1000676a1ae282e01bdd909ce77cd9122dca4a48d5eba5eece268a8914b2",
+        "authors": [
+          "Paul Erdős",
+          "Ralph J. Faudree",
+          "Cecil C. Rousseau",
+          "Richard H. Schelp"
+        ],
+        "locator": "Original question in The Size Ramsey Number, printed page 150, Section 3, Problem B, complete bipartite case. Exact formula in Asymptotic Size Ramsey Results for Bipartite Graphs, arXiv version 2, Section 4, Theorem 10, equation (16), two-color specialization.",
+        "prior_credit": "Erdős, Faudree, Rousseau and Schelp posed the fixed-part question in 1978 and gave bounds. Oleg Pikhurko obtained the leading coefficient and a bounded error in Theorem 10."
+      },
+      "reading": {
+        "en": {
+          "statement": "Determine the asymptotic size Ramsey number of $K_{s,t}$ for each fixed positive integer $s$ as the positive integer $t$ tends to infinity, as asked in the complete bipartite part of Problem B. Pikhurko's formula gives\n$$\\widehat r(K_{s,t})=c_s t+O_s(1)\\qquad(t\\to\\infty),$$\nwhere the minimum below is attained.\n$$c_s=\\min_{\\substack{a\\in\\mathbb N\\\\a\\ge2s-1}}\n\\frac{2a\\binom{a}{s}}{\\binom{\\lfloor a/2\\rfloor}{s}+\\binom{\\lceil a/2\\rceil}{s}}.$$\n\nHere $O_s(1)$ means that for each fixed $s$ the absolute error is bounded for all sufficiently large $t$ by a constant that may depend on $s$. In particular, $\\widehat r(K_{s,t})/t$ tends to $c_s$.",
+          "title": "The leading coefficient of the size Ramsey number of complete bipartite graphs with one fixed part",
+          "value": "This specifies the leading coefficient for every fixed part size and quantifies the error as the other part grows."
+        },
+        "zh": {
+          "statement": "Problem B 的完全二部图子问要求确定以下渐近行为。对每个固定的正整数 $s$，令正整数 $t$ 趋于无穷。Pikhurko 给出的公式为\n$$\\widehat r(K_{s,t})=c_s t+O_s(1)\\qquad(t\\to\\infty),$$\n其中下列最小值可取到。\n$$c_s=\\min_{\\substack{a\\in\\mathbb N\\\\a\\ge2s-1}}\n\\frac{2a\\binom{a}{s}}{\\binom{\\lfloor a/2\\rfloor}{s}+\\binom{\\lceil a/2\\rceil}{s}}.$$\n\n这里的 $O_s(1)$ 表示对每个固定的 $s$，当 $t$ 充分大时，绝对误差由一个可依赖于 $s$ 的常数控制。因此 $\\widehat r(K_{s,t})/t$ 趋于 $c_s$。",
+          "title": "固定一侧大小时完全二部图边数拉姆齐数的首项系数",
+          "value": "该结果给出每个固定侧大小对应的首项系数，并控制另一侧增长时的误差。"
+        }
+      }
+    }
+  }
 }
